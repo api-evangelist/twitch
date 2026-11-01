@@ -1,4 +1,4 @@
-# Twitch (twitch)
+# Twitch
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,308 +66,284 @@
 
 Twitch is a live streaming platform for gamers, content creators, and communities.
 
-**APIs.json:** [https://www.twitch.tv](https://www.twitch.tv)
-
-## Tags
+**Areas:** Entertainment · Gaming · Live Streaming · Streaming · Video · Twitch · Real-Time
+
+## Twitch on APIs.io
+
+Everything profiled for Twitch is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/twitch/](https://apis.io/providers/twitch/)** — or go straight to one of the APIs or properties below.
+
+### APIs (43)
+
+- [Twitch EventSub](https://apis.io/apis/twitch/twitch-eventsub/) — EventSub is Twitch's webhook-based subscription service for receiving real-time notifications about events on Twitch.
+- [Twitch Chat API](https://apis.io/apis/twitch/twitch-chat-api/) — IRC and WebSocket-based APIs for integrating with Twitch chat.
+- [Twitch Embed API](https://apis.io/apis/twitch/twitch-embed-api/) — APIs for embedding Twitch live streams, video on demand, clips, and chat into external websites.
+- [Twitch Ads API](https://apis.io/apis/twitch/twitch-ads-api/) — Manage and start commercial ad breaks
+- [Twitch Analytics API](https://apis.io/apis/twitch/twitch-analytics-api/) — Retrieve Drops analytics
+- [Twitch Bits API](https://apis.io/apis/twitch/twitch-bits-api/) — Retrieve Bits leaderboard and Cheermote information
+- [Twitch Channel Points API](https://apis.io/apis/twitch/twitch-channel-points-api/) — Manage custom channel point rewards and redemptions
+- [Twitch Channels API](https://apis.io/apis/twitch/twitch-channels-api/) — Manage channel information and editors
+- [Twitch Characters API](https://apis.io/apis/twitch/twitch-characters-api/) — Game character data
+- [Twitch Charity API](https://apis.io/apis/twitch/twitch-charity-api/) — Retrieve charity campaign information
+- [Twitch Chat API](https://apis.io/apis/twitch/twitch-chat-api/) — Manage chat settings, emotes, badges, and announcements
+- [Twitch Clips API](https://apis.io/apis/twitch/twitch-clips-api/) — Create and retrieve clips
+- [Twitch Collections API](https://apis.io/apis/twitch/twitch-collections-api/) — Game collections and franchises
+- [Twitch Companies API](https://apis.io/apis/twitch/twitch-companies-api/) — Game company data
+- [Twitch Conduits API](https://apis.io/apis/twitch/twitch-conduits-api/) — Manage EventSub conduits and shards
+- [Twitch Configuration API](https://apis.io/apis/twitch/twitch-configuration-api/) — Extension configuration service
+- [Twitch Entitlements API](https://apis.io/apis/twitch/twitch-entitlements-api/) — Manage Drops entitlements and fulfillment
+- [Twitch EventSub API](https://apis.io/apis/twitch/twitch-eventsub-api/) — Manage EventSub subscriptions
+- [Twitch Extension Analytics API](https://apis.io/apis/twitch/twitch-extension-analytics-api/) — Analytics data for extensions
+- [Twitch Extensions API](https://apis.io/apis/twitch/twitch-extensions-api/) — Manage and query extension information
+- [Twitch Game Analytics API](https://apis.io/apis/twitch/twitch-game-analytics-api/) — Analytics data for games
+- [Twitch Games API](https://apis.io/apis/twitch/twitch-games-api/) — Retrieve game/category information
+- [Twitch Genres API](https://apis.io/apis/twitch/twitch-genres-api/) — Game genre data
+- [Twitch Goals API](https://apis.io/apis/twitch/twitch-goals-api/) — Retrieve creator goals
+- [Twitch Hype Train API](https://apis.io/apis/twitch/twitch-hype-train-api/) — Retrieve Hype Train events
+- [Twitch Ingest API](https://apis.io/apis/twitch/twitch-ingest-api/) — Ingest server information for broadcasting
+- [Twitch Media API](https://apis.io/apis/twitch/twitch-media-api/) — Screenshots, artwork, and videos
+- [Twitch Moderation API](https://apis.io/apis/twitch/twitch-moderation-api/) — Manage channel moderation including bans, blocks, and AutoMod
+- [Twitch Platforms API](https://apis.io/apis/twitch/twitch-platforms-api/) — Gaming platform data
+- [Twitch Polls API](https://apis.io/apis/twitch/twitch-polls-api/) — Create and manage channel polls
+- [Twitch Predictions API](https://apis.io/apis/twitch/twitch-predictions-api/) — Create and manage channel predictions
+- [Twitch Pubsub API](https://apis.io/apis/twitch/twitch-pubsub-api/) — Extension PubSub messaging
+- [Twitch Raids API](https://apis.io/apis/twitch/twitch-raids-api/) — Start and cancel raids
+- [Twitch Schedule API](https://apis.io/apis/twitch/twitch-schedule-api/) — Manage channel stream schedules
+- [Twitch Search API](https://apis.io/apis/twitch/twitch-search-api/) — Search for channels and categories
+- [Twitch Streams API](https://apis.io/apis/twitch/twitch-streams-api/) — Retrieve stream information and markers
+- [Twitch Subscriptions API](https://apis.io/apis/twitch/twitch-subscriptions-api/) — Retrieve subscription information
+- [Twitch Teams API](https://apis.io/apis/twitch/twitch-teams-api/) — Retrieve team information
+- [Twitch Themes API](https://apis.io/apis/twitch/twitch-themes-api/) — Game theme data
+- [Twitch Transactions API](https://apis.io/apis/twitch/twitch-transactions-api/) — Extension Bits transactions
+- [Twitch Users API](https://apis.io/apis/twitch/twitch-users-api/) — Manage user information and blocks
+- [Twitch Videos API](https://apis.io/apis/twitch/twitch-videos-api/) — Manage and retrieve videos
+- [Twitch Whispers API](https://apis.io/apis/twitch/twitch-whispers-api/) — Send whisper messages
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Twitch EventSub](https://apis.io/asyncapis/twitch/twitch-eventsub-asyncapi/)
+
+#### Event channels (33)
+
+Individual events and webhooks the provider emits.
+
+- [channel.ban](https://apis.io/channels/twitch/channel-ban/)
+- [channel.channel_points_custom_reward.add](https://apis.io/channels/twitch/channel-channel-points-custom-reward-add/)
+- [channel.channel_points_custom_reward_redemption.add](https://apis.io/channels/twitch/channel-channel-points-custom-reward-redemption-add/)
+- [channel.charity_campaign.donate](https://apis.io/channels/twitch/channel-charity-campaign-donate/)
+- [channel.chat.message](https://apis.io/channels/twitch/channel-chat-message/)
+- [channel.chat.notification](https://apis.io/channels/twitch/channel-chat-notification/)
+- [channel.cheer](https://apis.io/channels/twitch/channel-cheer/)
+- [channel.follow](https://apis.io/channels/twitch/channel-follow/)
+- [channel.goal.begin](https://apis.io/channels/twitch/channel-goal-begin/)
+- [channel.goal.end](https://apis.io/channels/twitch/channel-goal-end/)
+- [channel.goal.progress](https://apis.io/channels/twitch/channel-goal-progress/)
+- [channel.hype_train.begin](https://apis.io/channels/twitch/channel-hype-train-begin/)
+- [channel.hype_train.end](https://apis.io/channels/twitch/channel-hype-train-end/)
+- [channel.hype_train.progress](https://apis.io/channels/twitch/channel-hype-train-progress/)
+- [channel.moderator.add](https://apis.io/channels/twitch/channel-moderator-add/)
+- [channel.moderator.remove](https://apis.io/channels/twitch/channel-moderator-remove/)
+- [channel.poll.begin](https://apis.io/channels/twitch/channel-poll-begin/)
+- [channel.poll.end](https://apis.io/channels/twitch/channel-poll-end/)
+- [channel.prediction.begin](https://apis.io/channels/twitch/channel-prediction-begin/)
+- [channel.prediction.end](https://apis.io/channels/twitch/channel-prediction-end/)
+- [channel.raid](https://apis.io/channels/twitch/channel-raid/)
+- [channel.subscribe](https://apis.io/channels/twitch/channel-subscribe/)
+- [channel.subscription.end](https://apis.io/channels/twitch/channel-subscription-end/)
+- [channel.subscription.gift](https://apis.io/channels/twitch/channel-subscription-gift/)
+- [channel.subscription.message](https://apis.io/channels/twitch/channel-subscription-message/)
+- …and 8 more published on APIs.io
+
+#### GraphQL (1)
+
+GraphQL schemas.
+
+- [Moved to /providers/twitch/](https://apis.io/graphqls/twitch/twitch-graphql/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Entertainment
-- Gaming
-- Live Video
-- Streaming
-- Video
-
-## Timestamps
-
-- **Created:** 2024
-- **Modified:** 2026-05-19
-
-## APIs
-
-### Twitch API
-
-The Twitch API enables developers to build experiences that integrate with Twitch, including retrieving stream data, managing users, and interacting with chat.
-
-- **Human URL:** [https://dev.twitch.tv/](https://dev.twitch.tv/)
-- **Base URL:** `https://api.twitch.tv/helix`
-
-#### Tags
-
-- Chat
-- Gaming
-- Streaming
-- Video
-
-#### Properties
-
-- [Documentation](https://dev.twitch.tv/docs/api/)
-- [OpenAPI](https://dev.twitch.tv/docs/api/reference) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Authentication](https://dev.twitch.tv/docs/authentication)
-- [Getting Started](https://dev.twitch.tv/docs/api/get-started)
-- [Rate Limits](https://dev.twitch.tv/docs/api/guide#rate-limits)
-- [Webhooks](https://dev.twitch.tv/docs/eventsub)
-- [A P I  Status](https://devstatus.twitch.tv/)
-- [Terms of Service](https://www.twitch.tv/p/legal/terms-of-service/)
-- [Privacy Policy](https://www.twitch.tv/p/legal/privacy-notice/)
-- [Scopes](https://dev.twitch.tv/docs/authentication/scopes/)
-- [Changelog](https://dev.twitch.tv/docs/change-log/)
-- [Migration  Guide](https://dev.twitch.tv/docs/api/migration)
-- [Concepts](https://dev.twitch.tv/docs/api/guide)
-- [Clips](https://dev.twitch.tv/docs/api/clips)
-- [Videos](https://dev.twitch.tv/docs/api/videos/)
-- [OpenAPI](openapi/twitch-helix-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/twitch-helix.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-helix.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Twitch EventSub
-
-EventSub is Twitch's webhook-based subscription service for receiving real-time notifications about events on Twitch.
-
-- **Human URL:** [https://dev.twitch.tv/docs/eventsub](https://dev.twitch.tv/docs/eventsub)
-- **Base URL:** `https://api.twitch.tv/helix/eventsub`
-
-#### Tags
-
-- Events
-- Notifications
-- Webhooks
-
-#### Properties
-
-- [Documentation](https://dev.twitch.tv/docs/eventsub)
-- [Subscription  Types](https://dev.twitch.tv/docs/eventsub/eventsub-subscription-types)
-- [Web Socket  Reference](https://dev.twitch.tv/docs/eventsub/websocket-reference/)
-- [Handling  Web Socket  Events](https://dev.twitch.tv/docs/eventsub/handling-websocket-events/)
-- [Handling  Conduit  Events](https://dev.twitch.tv/docs/eventsub/handling-conduit-events/)
-- [AsyncAPI](asyncapi/twitch-eventsub-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/twitch-drops.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-drops.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-extensions.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-extensions.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-helix.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-helix.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-igdb.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-igdb.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-insights-analytics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-insights-analytics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-video-broadcast.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-video-broadcast.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Twitch Chat API
-
-IRC and WebSocket-based APIs for integrating with Twitch chat.
-
-- **Human URL:** [https://dev.twitch.tv/docs/chat](https://dev.twitch.tv/docs/chat)
-- **Base URL:** `wss://irc-ws.chat.twitch.tv:443`
-
-#### Tags
-
-- Chat
-- Irc
-- Messaging
-- Websocket
-
-#### Properties
-
-- [Documentation](https://dev.twitch.tv/docs/chat)
-- [Chat  Commands](https://dev.twitch.tv/docs/irc/commands)
-- [Chat  Badges](https://dev.twitch.tv/docs/irc/tags#privmsg-tags)
-- [Authentication](https://dev.twitch.tv/docs/chat/authenticating/)
-- [Postman Collection](collections/twitch-drops.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-drops.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-extensions.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-extensions.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-helix.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-helix.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-igdb.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-igdb.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-insights-analytics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-insights-analytics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-video-broadcast.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-video-broadcast.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Twitch Embed API
-
-APIs for embedding Twitch live streams, video on demand, clips, and chat into external websites.
-
-- **Human URL:** [https://dev.twitch.tv/docs/embed/](https://dev.twitch.tv/docs/embed/)
-- **Base URL:** `https://embed.twitch.tv`
-
-#### Tags
+- [Twitch Agentic Access](https://apis.io/agentic-access/twitch/twitch-agentic-access/)
 
-- Chat
-- Clips
-- Embed
-- Player
-- Video
+#### JSON Schema (6)
 
-#### Properties
+The data models the API reads and writes.
 
-- [Documentation](https://dev.twitch.tv/docs/embed/)
-- [Video and  Clips](https://dev.twitch.tv/docs/embed/video-and-clips/)
-- [Chat](https://dev.twitch.tv/docs/embed/chat/)
-- [Everything](https://dev.twitch.tv/docs/embed/everything/)
-- [Postman Collection](collections/twitch-drops.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-drops.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-extensions.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-extensions.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-helix.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-helix.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-igdb.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-igdb.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-insights-analytics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-insights-analytics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/twitch-video-broadcast.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-video-broadcast.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Twitch Channel](https://apis.io/schemas/twitch/twitch-channel/)
+- [Twitch Clip](https://apis.io/schemas/twitch/twitch-clip/)
+- [Twitch Stream](https://apis.io/schemas/twitch/twitch-stream/)
+- [Twitch Subscription](https://apis.io/schemas/twitch/twitch-subscription/)
+- [Twitch User](https://apis.io/schemas/twitch/twitch-user/)
+- [Twitch Video](https://apis.io/schemas/twitch/twitch-video/)
 
-### Twitch Extensions API
+#### JSON Structure (3)
 
-APIs for building interactive extensions that run as overlays or panels on Twitch channels, communicating via a sandboxed iframe.
+Data models expressed in JSON Structure.
 
-- **Human URL:** [https://dev.twitch.tv/docs/extensions/](https://dev.twitch.tv/docs/extensions/)
-- **Base URL:** `https://api.twitch.tv/helix/extensions`
+- [Twitch Channel Structure](https://apis.io/json-structure/twitch/twitch-channel-structure/)
+- [Twitch Stream Structure](https://apis.io/json-structure/twitch/twitch-stream-structure/)
+- [Twitch User Structure](https://apis.io/json-structure/twitch/twitch-user-structure/)
 
-#### Tags
+#### JSON-LD (1)
 
-- Extensions
-- Interactive
-- Overlays
-- Panels
+Linked-data contexts for the provider's vocabulary.
 
-#### Properties
+- [Twitch Context](https://apis.io/jsonld/twitch/twitch-context/)
 
-- [Documentation](https://dev.twitch.tv/docs/extensions/)
-- [Building  Extensions](https://dev.twitch.tv/docs/extensions/building/)
-- [Extensions  Reference](https://dev.twitch.tv/docs/extensions/reference/)
-- [Frontend  A P I  Usage](https://dev.twitch.tv/docs/extensions/frontend-api-usage/)
-- [OpenAPI](openapi/twitch-extensions-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/twitch-extensions.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-extensions.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Vocabulary (1)
 
-### Twitch Drops API
+The provider's domain terms, defined.
 
-APIs for game developers to create and manage Drops campaigns that grant in-game rewards to Twitch viewers watching streamers play their game.
+- [Twitch Vocabulary](https://apis.io/vocabularies/twitch/twitch-vocabulary/)
 
-- **Human URL:** [https://dev.twitch.tv/docs/drops/](https://dev.twitch.tv/docs/drops/)
-- **Base URL:** `https://api.twitch.tv/helix`
+#### Examples (5)
 
-#### Tags
+Example requests and responses.
 
-- Campaigns
-- Drops
-- Gaming
-- Rewards
+- [Twitch Create Clip Example](https://apis.io/examples/twitch/twitch-create-clip-example/)
+- [Twitch Get Clips Example](https://apis.io/examples/twitch/twitch-get-clips-example/)
+- [Twitch Get Streams Example](https://apis.io/examples/twitch/twitch-get-streams-example/)
+- [Twitch Get Users Example](https://apis.io/examples/twitch/twitch-get-users-example/)
+- [Twitch Search Channels Example](https://apis.io/examples/twitch/twitch-search-channels-example/)
 
-#### Properties
+#### Collections (46)
 
-- [Documentation](https://dev.twitch.tv/docs/drops/)
-- [Campaign  Guide](https://dev.twitch.tv/docs/drops/campaign-guide)
-- [Technical  Guide](https://dev.twitch.tv/docs/drops/technical-guide/)
-- [OpenAPI](openapi/twitch-drops-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/twitch-drops.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-drops.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Postman and Open Collection request collections.
 
-### Twitch Video Broadcast API
+- [Twitch Drops Ads API](https://apis.io/collections/twitch/open-twitch-ads-api/)
+- [Twitch Drops Ads Analytics API](https://apis.io/collections/twitch/open-twitch-analytics-api/)
+- [Twitch Drops Ads Bits API](https://apis.io/collections/twitch/open-twitch-bits-api/)
+- [Twitch Drops Ads Channel Points API](https://apis.io/collections/twitch/open-twitch-channel-points-api/)
+- [Twitch Drops Ads Channels API](https://apis.io/collections/twitch/open-twitch-channels-api/)
+- [Twitch Drops Ads Characters API](https://apis.io/collections/twitch/open-twitch-characters-api/)
+- [Twitch Drops Ads Charity API](https://apis.io/collections/twitch/open-twitch-charity-api/)
+- [Twitch Drops Ads Chat API](https://apis.io/collections/twitch/open-twitch-chat-api/)
+- [Twitch Drops Ads Clips API](https://apis.io/collections/twitch/open-twitch-clips-api/)
+- [Twitch Drops Ads Collections API](https://apis.io/collections/twitch/open-twitch-collections-api/)
+- [Twitch Drops Ads Companies API](https://apis.io/collections/twitch/open-twitch-companies-api/)
+- [Twitch Drops Ads Conduits API](https://apis.io/collections/twitch/open-twitch-conduits-api/)
+- [Twitch Drops Ads Configuration API](https://apis.io/collections/twitch/open-twitch-configuration-api/)
+- [Twitch Drops API](https://apis.io/collections/twitch/open-twitch-drops/)
+- [Twitch Drops Ads Entitlements API](https://apis.io/collections/twitch/open-twitch-entitlements-api/)
+- [Twitch Drops Ads EventSub API](https://apis.io/collections/twitch/open-twitch-eventsub-api/)
+- [Twitch Drops Ads Extension Analytics API](https://apis.io/collections/twitch/open-twitch-extension-analytics-api/)
+- [Twitch Extensions API](https://apis.io/collections/twitch/open-twitch-extensions/)
+- [Twitch Drops Ads Extensions API](https://apis.io/collections/twitch/open-twitch-extensions-api/)
+- [Twitch Drops Ads Game Analytics API](https://apis.io/collections/twitch/open-twitch-game-analytics-api/)
+- [Twitch Drops Ads Games API](https://apis.io/collections/twitch/open-twitch-games-api/)
+- [Twitch Drops Ads Genres API](https://apis.io/collections/twitch/open-twitch-genres-api/)
+- [Twitch Drops Ads Goals API](https://apis.io/collections/twitch/open-twitch-goals-api/)
+- [Twitch Helix API](https://apis.io/collections/twitch/open-twitch-helix/)
+- [Twitch Drops Ads Hype Train API](https://apis.io/collections/twitch/open-twitch-hype-train-api/)
+- …and 21 more published on APIs.io
 
-API for retrieving ingest server information used by broadcasters to send live video streams to Twitch via RTMP.
+#### Governance rules (3)
 
-- **Human URL:** [https://dev.twitch.tv/docs/video-broadcast/](https://dev.twitch.tv/docs/video-broadcast/)
-- **Base URL:** `https://ingest.twitch.tv`
+Spectral rulesets for the provider's contracts.
 
-#### Tags
+- [Twitch — asyncapi rules](https://apis.io/rules/twitch/twitch-asyncapi-spectral-rules/)
+- [Twitch — jsonschema rules](https://apis.io/rules/twitch/twitch-jsonschema-spectral-rules/)
+- [Twitch API Rules](https://apis.io/rules/twitch/twitch-rules/)
 
-- Broadcast
-- Ingest
-- Rtmp
-- Streaming
-- Video
+#### Security (2)
 
-#### Properties
+Authentication, trust centre, and vulnerability disclosure.
 
-- [Documentation](https://dev.twitch.tv/docs/video-broadcast/)
-- [API Reference](https://dev.twitch.tv/docs/video-broadcast/reference/)
-- [OpenAPI](openapi/twitch-video-broadcast-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/twitch-video-broadcast.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-video-broadcast.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Twitch Authentication](https://apis.io/security/twitch/twitch-authentication/)
+- [Twitch Domain Security](https://apis.io/security/twitch/twitch-domain-security/)
 
-### Twitch Insights and Analytics API
+#### OAuth scopes (1)
 
-APIs for accessing extension and game analytics data including views, clicks, hours watched, and concurrent streamers as downloadable CSV reports.
+The permissions the API asks for.
 
-- **Human URL:** [https://dev.twitch.tv/docs/insights/](https://dev.twitch.tv/docs/insights/)
-- **Base URL:** `https://api.twitch.tv/helix/analytics`
+- [Twitch Scopes](https://apis.io/scopes/twitch/twitch-scopes/)
 
-#### Tags
+#### Plans and pricing (1)
 
-- Analytics
-- Insights
-- Metrics
-- Reporting
+Published plans, tiers and prices.
 
-#### Properties
+- [Twitch Plans Pricing](https://apis.io/plans/twitch/twitch-plans-pricing/)
 
-- [Documentation](https://dev.twitch.tv/docs/insights/)
-- [Dashboard](https://dev.twitch.tv/insights/)
-- [OpenAPI](openapi/twitch-insights-analytics-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/twitch-insights-analytics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-insights-analytics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Rate limits (1)
 
-### IGDB API
+Published request limits.
 
-The Internet Game Database API provides comprehensive video game information including metadata, ratings, and media, and is owned and operated by Twitch.
+- [Twitch Rate Limits](https://apis.io/rate-limits/twitch/twitch-rate-limits/)
 
-- **Human URL:** [https://api-docs.igdb.com/](https://api-docs.igdb.com/)
-- **Base URL:** `https://api.igdb.com/v4`
+#### FinOps (1)
 
-#### Tags
+What the API costs to run, by operation.
 
-- Database
-- Games
-- Metadata
-- Ratings
+- [Twitch Finops](https://apis.io/finops/twitch/twitch-finops/)
 
-#### Properties
+## Where to find this API
 
-- [Documentation](https://api-docs.igdb.com/)
-- [Authentication](https://dev.twitch.tv/docs/authentication)
-- [OpenAPI](openapi/twitch-igdb-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/twitch-igdb.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/twitch-igdb.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/twitch-tv)
-- [Developer  Portal](https://dev.twitch.tv/)
-- [Console](https://dev.twitch.tv/console)
-- [Blog](https://blog.twitch.tv/en/tags/developers/)
-- [Git Hub](https://github.com/twitchdev)
-- [Extensions](https://dev.twitch.tv/docs/extensions)
-- [C L I  Tools](https://dev.twitch.tv/docs/cli)
+- [Website](https://www.twitch.tv/)
 - [Support](https://dev.twitch.tv/support/)
-- [Forum](https://discuss.dev.twitch.com/)
-- [Feedback](https://twitch.uservoice.com/forums/310213-developers)
-- [Community  Resources](https://dev.twitch.tv/code/)
-- [Products](https://dev.twitch.tv/products/)
 - [Changelog](https://dev.twitch.tv/docs/change-log/)
-- [Product  Lifecycle](https://dev.twitch.tv/docs/product-lifecycle/)
-- [Authentication](https://dev.twitch.tv/docs/authentication)
-- [Mobile  Deep  Links](https://dev.twitch.tv/docs/mobile-deeplinks/)
-- [Game  Engine  Plugins](https://dev.twitch.tv/docs/game-engine-plugins/)
-- [Terms of Service](https://www.twitch.tv/p/legal/terms-of-service/)
-- [Privacy Policy](https://www.twitch.tv/p/legal/privacy-notice/)
-- [JSON-LD](json-ld/twitch-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [JSON Schema](json-schema/twitch-stream-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/twitch-user-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/twitch-channel-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/twitch-clip-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/twitch-subscription-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/twitch-video-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/twitch-stream-structure.json)
-- [JSON Structure](json-structure/twitch-channel-structure.json)
-- [JSON Structure](json-structure/twitch-user-structure.json)
-- [Vocabulary](vocabulary/twitch-vocabulary.yml)
-- [Spectral Rules](rules/twitch-rules.yml)
+- [Blog](https://blog.twitch.tv/en/tags/developers/)
+- [Terms of service](https://www.twitch.tv/p/legal/terms-of-service/)
+- [Privacy policy](https://www.twitch.tv/p/legal/privacy-notice/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 50.5** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 60.8 |
+| Contract governance | 27.3 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 64.3 |
+| Access clarity | 26.3 |
+
+**Agent readiness 32.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/twitch/](https://apis.io/providers/twitch/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Twitch: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/twitch/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
