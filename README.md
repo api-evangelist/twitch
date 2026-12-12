@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Twitch is a live streaming platform for gamers, content creators, and communities.
+Twitch is an interactive livestreaming service for content spanning gaming, entertainment, sports, music, and more, providing creators a platform to build communities and engage audiences in real-time video broadcasts.
 
 **Areas:** Entertainment · Gaming · Live Streaming · Streaming · Video · Twitch · Real-Time
 
@@ -75,7 +75,7 @@ Everything profiled for Twitch is published on APIs.io rather than in this repos
 ### APIs (43)
 
 - [Twitch EventSub](https://apis.io/apis/twitch/twitch-eventsub/) — EventSub is Twitch's webhook-based subscription service for receiving real-time notifications about events on Twitch.
-- [Twitch Chat API](https://apis.io/apis/twitch/twitch-chat-api/) — IRC and WebSocket-based APIs for integrating with Twitch chat.
+- [Twitch Chat API](https://apis.io/apis/twitch/twitch-chat-api-2/) — IRC and WebSocket-based APIs for integrating with Twitch chat.
 - [Twitch Embed API](https://apis.io/apis/twitch/twitch-embed-api/) — APIs for embedding Twitch live streams, video on demand, clips, and chat into external websites.
 - [Twitch Ads API](https://apis.io/apis/twitch/twitch-ads-api/) — Manage and start commercial ad breaks
 - [Twitch Analytics API](https://apis.io/apis/twitch/twitch-analytics-api/) — Retrieve Drops analytics
@@ -90,12 +90,10 @@ Everything profiled for Twitch is published on APIs.io rather than in this repos
 - [Twitch Companies API](https://apis.io/apis/twitch/twitch-companies-api/) — Game company data
 - [Twitch Conduits API](https://apis.io/apis/twitch/twitch-conduits-api/) — Manage EventSub conduits and shards
 - [Twitch Configuration API](https://apis.io/apis/twitch/twitch-configuration-api/) — Extension configuration service
-- [Twitch Entitlements API](https://apis.io/apis/twitch/twitch-entitlements-api/) — Manage Drops entitlements and fulfillment
 - [Twitch EventSub API](https://apis.io/apis/twitch/twitch-eventsub-api/) — Manage EventSub subscriptions
 - [Twitch Extension Analytics API](https://apis.io/apis/twitch/twitch-extension-analytics-api/) — Analytics data for extensions
 - [Twitch Extensions API](https://apis.io/apis/twitch/twitch-extensions-api/) — Manage and query extension information
 - [Twitch Game Analytics API](https://apis.io/apis/twitch/twitch-game-analytics-api/) — Analytics data for games
-- [Twitch Games API](https://apis.io/apis/twitch/twitch-games-api/) — Retrieve game/category information
 - [Twitch Genres API](https://apis.io/apis/twitch/twitch-genres-api/) — Game genre data
 - [Twitch Goals API](https://apis.io/apis/twitch/twitch-goals-api/) — Retrieve creator goals
 - [Twitch Hype Train API](https://apis.io/apis/twitch/twitch-hype-train-api/) — Retrieve Hype Train events
@@ -108,7 +106,6 @@ Everything profiled for Twitch is published on APIs.io rather than in this repos
 - [Twitch Pubsub API](https://apis.io/apis/twitch/twitch-pubsub-api/) — Extension PubSub messaging
 - [Twitch Raids API](https://apis.io/apis/twitch/twitch-raids-api/) — Start and cancel raids
 - [Twitch Schedule API](https://apis.io/apis/twitch/twitch-schedule-api/) — Manage channel stream schedules
-- [Twitch Search API](https://apis.io/apis/twitch/twitch-search-api/) — Search for channels and categories
 - [Twitch Streams API](https://apis.io/apis/twitch/twitch-streams-api/) — Retrieve stream information and markers
 - [Twitch Subscriptions API](https://apis.io/apis/twitch/twitch-subscriptions-api/) — Retrieve subscription information
 - [Twitch Teams API](https://apis.io/apis/twitch/twitch-teams-api/) — Retrieve team information
@@ -117,16 +114,20 @@ Everything profiled for Twitch is published on APIs.io rather than in this repos
 - [Twitch Users API](https://apis.io/apis/twitch/twitch-users-api/) — Manage user information and blocks
 - [Twitch Videos API](https://apis.io/apis/twitch/twitch-videos-api/) — Manage and retrieve videos
 - [Twitch Whispers API](https://apis.io/apis/twitch/twitch-whispers-api/) — Send whisper messages
+- [Twitch Entitlements API](https://apis.io/apis/twitch/twitch-entitlements-api/) — Manage Drops entitlements and fulfillment
+- [Twitch Games API](https://apis.io/apis/twitch/twitch-games-api/) — Retrieve game/category information
+- [Twitch Search API](https://apis.io/apis/twitch/twitch-search-api/) — Search for channels and categories
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Twitch EventSub](https://apis.io/asyncapis/twitch/twitch-eventsub-asyncapi/)
+- [Twitch Webhooks](https://apis.io/asyncapis/twitch/twitch-webhooks/)
 
 #### Event channels (33)
 
@@ -159,28 +160,42 @@ Individual events and webhooks the provider emits.
 - [channel.subscription.message](https://apis.io/channels/twitch/channel-subscription-message/)
 - …and 8 more published on APIs.io
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/twitch/](https://apis.io/graphqls/twitch/twitch-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Twitch Agentic Access](https://apis.io/agentic-access/twitch/twitch-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (66)
 
 The data models the API reads and writes.
 
+- [ActiveExtensions](https://apis.io/schemas/twitch/twitch-active-extensions/)
+- [Artwork](https://apis.io/schemas/twitch/twitch-artwork/)
+- [BanResponse](https://apis.io/schemas/twitch/twitch-ban-response/)
+- [BannedUser](https://apis.io/schemas/twitch/twitch-banned-user/)
+- [BitsLeaderboardEntry](https://apis.io/schemas/twitch/twitch-bits-leaderboard-entry/)
+- [BitsProduct](https://apis.io/schemas/twitch/twitch-bits-product/)
+- [BitsProductInput](https://apis.io/schemas/twitch/twitch-bits-product-input/)
+- [BlockedUser](https://apis.io/schemas/twitch/twitch-blocked-user/)
 - [Twitch Channel](https://apis.io/schemas/twitch/twitch-channel/)
+- [ChannelEditor](https://apis.io/schemas/twitch/twitch-channel-editor/)
+- [ChannelSearchResult](https://apis.io/schemas/twitch/twitch-channel-search-result/)
+- [Character](https://apis.io/schemas/twitch/twitch-character/)
+- [CharityCampaign](https://apis.io/schemas/twitch/twitch-charity-campaign/)
+- [ChatBadgeSet](https://apis.io/schemas/twitch/twitch-chat-badge-set/)
+- [ChatSettings](https://apis.io/schemas/twitch/twitch-chat-settings/)
+- [ChatSettingsUpdate](https://apis.io/schemas/twitch/twitch-chat-settings-update/)
+- [Chatter](https://apis.io/schemas/twitch/twitch-chatter/)
+- [Cheermote](https://apis.io/schemas/twitch/twitch-cheermote/)
 - [Twitch Clip](https://apis.io/schemas/twitch/twitch-clip/)
-- [Twitch Stream](https://apis.io/schemas/twitch/twitch-stream/)
-- [Twitch Subscription](https://apis.io/schemas/twitch/twitch-subscription/)
-- [Twitch User](https://apis.io/schemas/twitch/twitch-user/)
-- [Twitch Video](https://apis.io/schemas/twitch/twitch-video/)
+- [Collection](https://apis.io/schemas/twitch/twitch-collection/)
+- [Commercial](https://apis.io/schemas/twitch/twitch-commercial/)
+- [Company](https://apis.io/schemas/twitch/twitch-company/)
+- [Conduit](https://apis.io/schemas/twitch/twitch-conduit/)
+- [ConduitShard](https://apis.io/schemas/twitch/twitch-conduit-shard/)
+- [Cover](https://apis.io/schemas/twitch/twitch-cover/)
+- …and 41 more published on APIs.io
 
 #### JSON Structure (3)
 
@@ -243,6 +258,37 @@ Postman and Open Collection request collections.
 - [Twitch Drops Ads Hype Train API](https://apis.io/collections/twitch/open-twitch-hype-train-api/)
 - …and 21 more published on APIs.io
 
+#### Overlays (40)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Twitch Ads Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-ads-api-phrasing-overlay/)
+- [Twitch Analytics Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-analytics-api-phrasing-overlay/)
+- [Twitch Bits Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-bits-api-phrasing-overlay/)
+- [Twitch Channel Points Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-channel-points-api-phrasing-overlay/)
+- [Twitch Channels Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-channels-api-phrasing-overlay/)
+- [Twitch Characters Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-characters-api-phrasing-overlay/)
+- [Twitch Charity Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-charity-api-phrasing-overlay/)
+- [Twitch Chat Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-chat-api-phrasing-overlay/)
+- [Twitch Clips Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-clips-api-phrasing-overlay/)
+- [Twitch Collections Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-collections-api-phrasing-overlay/)
+- [Twitch Companies Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-companies-api-phrasing-overlay/)
+- [Twitch Conduits Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-conduits-api-phrasing-overlay/)
+- [Twitch Configuration Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-configuration-api-phrasing-overlay/)
+- [Twitch Entitlements Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-entitlements-api-phrasing-overlay/)
+- [Twitch Eventsub Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-eventsub-api-phrasing-overlay/)
+- [Twitch Extension Analytics Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-extension-analytics-api-phrasing-overlay/)
+- [Twitch Extensions Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-extensions-api-phrasing-overlay/)
+- [Twitch Game Analytics Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-game-analytics-api-phrasing-overlay/)
+- [Twitch Games Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-games-api-phrasing-overlay/)
+- [Twitch Genres Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-genres-api-phrasing-overlay/)
+- [Twitch Goals Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-goals-api-phrasing-overlay/)
+- [Twitch Hype Train Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-hype-train-api-phrasing-overlay/)
+- [Twitch Ingest Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-ingest-api-phrasing-overlay/)
+- [Twitch Media Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-media-api-phrasing-overlay/)
+- [Twitch Moderation Api Phrasing Overlay](https://apis.io/overlays/twitch/twitch-moderation-api-phrasing-overlay/)
+- …and 15 more published on APIs.io
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -287,26 +333,28 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.twitch.tv/)
+- [Getting started](https://dev.twitch.tv/docs/game-engine-plugins/unity-guide)
 - [Support](https://dev.twitch.tv/support/)
 - [Changelog](https://dev.twitch.tv/docs/change-log/)
 - [Blog](https://blog.twitch.tv/en/tags/developers/)
+- [Security](https://www.twitch.tv/p/security/)
 - [Terms of service](https://www.twitch.tv/p/legal/terms-of-service/)
 - [Privacy policy](https://www.twitch.tv/p/legal/privacy-notice/)
 
 ## API Evangelist rating
 
-**Kin Score 50.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 69.6 |
-| Contract quality | 60.8 |
+| Discoverability | 62.5 |
+| Contract quality | 62.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 36.8 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 64.3 |
-| Access clarity | 26.3 |
+| Access clarity | 21.3 |
 
-**Agent readiness 32.2** — agent-ready
+**Agent readiness 36.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -316,10 +364,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -331,8 +379,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/twitch/](https://apis.io/providers/twitch/).
 
