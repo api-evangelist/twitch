@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Twitch is an interactive livestreaming service for content spanning gaming, entertainment, sports, music, and more, providing creators a platform to build communities and engage audiences in real-time video broadcasts.
+Twitch is a live streaming platform where millions of people gather daily to watch, chat, and create entertainment. It supports gaming, music, talk shows, sports, and various community events, offering tools for creators, advertisers, and developers to build and engage audiences worldwide.
 
 **Areas:** Entertainment · Gaming · Live Streaming · Streaming · Video · Twitch · Real-Time
 
